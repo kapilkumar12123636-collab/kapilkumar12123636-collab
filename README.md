@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Kapildeo Yadav 👋
+### Data Analyst | Python • SQL • Power BI • Excel • Generative AI
 
-<!--
-**kapilkumar12123636-collab/kapilkumar12123636-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📩 **Open to Data Analyst / Junior Data Analyst Opportunities (India & Dubai)**  
+📧 **Email:** kapilkumar12123636@gmail.com | 🔗 **LinkedIn:** [Connect on LinkedIn](https://www.linkedin.com/in/kapildeo-yadav-bb4b4b19a)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💼 Professional Summary
+Results-driven **Data Analyst** with **3.5 years of corporate experience**—including **2.5 years in Utility Data Operations** (handling billing verification, meter reading analytics, and customer data for British Gas at EXL Service) and **1 year in Banking & Financial Sales** (Axis Bank pre-approved loans at Teleperformance). 
+
+I combine strong business domain knowledge with **Python, SQL, Power BI, and Generative AI** to clean raw data, automate reporting, and uncover actionable business insights.
+
+---
+
+### 🛠️ Technical Skills
+- **Programming & Analysis:** Python (Pandas, NumPy, Matplotlib, Seaborn), SQL
+- **BI & Visualization:** Power BI, Advanced Excel (Pivot Tables, VLOOKUP, Power Query, Dashboards)
+- **Generative AI:** Prompt Engineering, AI-Assisted Data Analysis & Automated Insights (OpenAI / Gemini)
+- **Domain Expertise:** Utility Billing & Consumption Analytics, Customer Churn & Complaint Analysis, Banking & Loan Sales Analytics
+
+---
+
+### 📊 Featured Projects
+1. **[Python & GenAI Data Analysis Project](#)** *(Uploading Next)*
+   - End-to-end data cleaning, exploratory data analysis (EDA), and AI-driven insight generation using Python.
+2. **[Utility / Customer Data Insights Dashboard](#)** *(Coming Soon)*
+   - Interactive visualization and trend analysis using Power BI and SQL.
+
+---
+
+### 📫 Contact Me for Hiring / Interviews
+- **Email:** kapilkumar12123636@gmail.com
+- **LinkedIn:** [https://www.linkedin.com/in/kapildeo-yadav-bb4b4b19a](https://www.linkedin.com/in/kapildeo-yadav-bb4b4b19a)
+- **Location:** India (Open to Relocate - Dubai)
+-
